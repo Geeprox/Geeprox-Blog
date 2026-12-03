@@ -185,3 +185,4 @@ h1,h2,h3,h4{font-family:var(--serif);font-weight:600;font-kerning:normal;line-br
 .key-15-1{--kx:61.0000%;--ky:20.0000%}
 .key-15-2{--kx:67.0000%;--ky:71.0000%}
 .album-fit-16{--fit-width:42.09975%}
+.lineup dd .roster-entry{display:inline-block;max-width:100%;vertical-align:baseline}.lineup dd .roster-entry [data-listed]{display:inline}
