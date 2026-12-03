@@ -1,0 +1,3 @@
+Noto Sans SC and Noto Serif SC. SIL Open Font License 1.1.
+Source: https://github.com/google/fonts/tree/a3ce071dcb9e6fee84b92523b8064a9eee8742ad/ofl/
+Modified for Geeprox Blog: editorial glyph subsets, weight selection, WOFF2 encoding and font names.
