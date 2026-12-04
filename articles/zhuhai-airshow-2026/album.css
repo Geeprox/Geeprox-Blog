@@ -1,5 +1,5 @@
-@font-face{font-family:"Geeprox Reading Sans";font-style:normal;font-weight:400 700;font-display:swap;src:url("fonts/sans.woff2") format("woff2")}
-@font-face{font-family:"Geeprox Reading Serif";font-style:normal;font-weight:600;font-display:swap;src:url("fonts/serif.woff2") format("woff2")}
+@font-face{font-family:"Geeprox Reading Sans";font-style:normal;font-weight:400 700;font-display:swap;src:url("fonts/sans.woff2?v=94248879e9108e87") format("woff2")}
+@font-face{font-family:"Geeprox Reading Serif";font-style:normal;font-weight:600;font-display:swap;src:url("fonts/serif.woff2?v=ff8f2a734fd71b4b") format("woff2")}
 :root{color-scheme:light;--ink:#152d32;--body:#263e42;--muted:#526360;--rule:#c5cdc5;--paper:#faf8f2;--page:#fffdf7;--green:#264f4d;--accent:#994529;--soft:#e9eee7;--serif:"Geeprox Reading Serif","Songti SC","Noto Serif CJK SC",serif;--sans:"Geeprox Reading Sans","PingFang SC","Noto Sans CJK SC","Microsoft YaHei",system-ui,sans-serif}
 *,*::before,*::after{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-padding-top:1.25rem}
@@ -122,67 +122,367 @@ h1,h2,h3,h4{font-family:var(--serif);font-weight:600;font-kerning:normal;line-br
 
 .model-id{white-space:nowrap}
 
-.photo-setting-1{--frame:1.64;--natural:1.782683}
-.photo-setting-2{left:55%;top:22%}
-.photo-setting-3{--frame:1.67;--natural:1.067273}
-.photo-setting-4{left:31%;top:61%}
-.photo-setting-5{--frame:1.67;--natural:2.017167}
-.photo-setting-6{left:36.6%;top:16.14%}
-.photo-setting-7{--frame:1.67;--natural:1.412483}
-.photo-setting-8{left:65%;top:21%}
-.photo-setting-9{--frame:1.65;--natural:1.931429}
-.photo-setting-10{--frame:1.65;--natural:2.017167}
-.photo-setting-11{--frame:1.72;--natural:1.498829}
-.photo-setting-12{left:22%;top:77%}
-.photo-setting-13{left:70%;top:89%}
-.photo-setting-14{--frame:1.72;--natural:1.500586}
-.photo-setting-15{--frame:1.87;--natural:1.931429}
-.photo-setting-16{left:43%;top:14%}
-.photo-setting-17{--frame:1.87;--natural:1.541726}
-.photo-setting-18{left:26%;top:15%}
-.photo-setting-19{left:63%;top:32%}
-.photo-setting-20{--frame:1.86;--natural:2.017167}
-.photo-setting-21{left:78%;top:88%}
-.photo-setting-22{--frame:1.86;--natural:1.333333}
-.photo-setting-23{left:72%;top:21%}
-.photo-setting-24{--frame:1.68;--natural:1.727447}
-.photo-setting-25{left:27%;top:21%}
-.photo-setting-26{--frame:1.85;--natural:1.500000}
-.photo-setting-27{left:33%;top:19%}
-.photo-setting-28{--frame:1.78;--natural:1.333333}
-.photo-setting-29{left:61%;top:20%}
-.photo-setting-30{left:67%;top:71%}
-.photo-setting-31{--frame:1.78;--natural:0.749376}
-
-.album-fit-1{--fit-width:100.00000%}
-.key-1-1{--kx:55.0000%;--ky:22.0001%}
-.album-fit-2{--fit-width:63.90855%}
-.key-2-1{--kx:31.0000%;--ky:61.0000%}
+.album-fit-1{--fit-width:91.60655%}
+.key-1-1{--kx:42.0000%;--ky:73.9996%}
+.album-fit-2{--fit-width:100.00000%}
+.key-2-1{--kx:55.0000%;--ky:22.0001%}
 .album-fit-3{--fit-width:100.00000%}
-.key-3-1{--kx:36.6000%;--ky:16.1373%}
-.album-fit-4{--fit-width:84.57982%}
-.key-4-1{--kx:65.0000%;--ky:20.9994%}
+.key-3-1{--kx:22.0000%;--ky:17.0000%}
+.album-fit-4{--fit-width:63.90855%}
+.key-4-1{--kx:31.0000%;--ky:61.0000%}
 .album-fit-5{--fit-width:100.00000%}
+.key-5-1{--kx:64.0000%;--ky:27.9998%}
 .album-fit-6{--fit-width:100.00000%}
-.album-fit-7{--fit-width:87.14122%}
-.key-7-1{--kx:22.0000%;--ky:76.9993%}
-.key-7-2{--kx:70.0000%;--ky:89.0005%}
-.album-fit-8{--fit-width:87.24338%}
-.album-fit-9{--fit-width:100.00000%}
-.key-9-1{--kx:43.0000%;--ky:14.0009%}
-.album-fit-10{--fit-width:82.44522%}
-.key-10-1{--kx:26.0000%;--ky:14.9994%}
-.key-10-2{--kx:63.0000%;--ky:32.0001%}
-.album-fit-11{--fit-width:100.00000%}
-.key-11-1{--kx:78.0000%;--ky:88.0009%}
-.album-fit-12{--fit-width:71.68459%}
-.key-12-1{--kx:72.0000%;--ky:21.0000%}
+.key-6-1{--kx:36.6000%;--ky:16.1373%}
+.album-fit-7{--fit-width:84.57982%}
+.key-7-1{--kx:65.0000%;--ky:20.9994%}
+.album-fit-8{--fit-width:80.41494%}
+.key-8-1{--kx:62.0000%;--ky:17.0000%}
+.album-fit-9{--fit-width:86.25151%}
+.key-9-1{--kx:71.0000%;--ky:76.0000%}
+.album-fit-10{--fit-width:99.06098%}
+.album-fit-11{--fit-width:91.03915%}
+.album-fit-12{--fit-width:100.00000%}
 .album-fit-13{--fit-width:100.00000%}
-.key-13-1{--kx:27.0000%;--ky:21.0006%}
-.album-fit-14{--fit-width:81.08108%}
-.key-14-1{--kx:33.0000%;--ky:19.0005%}
-.album-fit-15{--fit-width:74.90637%}
-.key-15-1{--kx:61.0000%;--ky:20.0000%}
-.key-15-2{--kx:67.0000%;--ky:71.0000%}
-.album-fit-16{--fit-width:42.09975%}
+.album-fit-14{--fit-width:87.14122%}
+.key-14-1{--kx:22.0000%;--ky:76.9993%}
+.key-14-2{--kx:70.0000%;--ky:89.0005%}
+.album-fit-15{--fit-width:87.24338%}
+.album-fit-16{--fit-width:100.00000%}
+.key-16-1{--kx:43.0000%;--ky:14.0009%}
+.album-fit-17{--fit-width:82.44522%}
+.key-17-1{--kx:26.0000%;--ky:14.9994%}
+.key-17-2{--kx:63.0000%;--ky:32.0001%}
+.album-fit-18{--fit-width:100.00000%}
+.key-18-1{--kx:78.0000%;--ky:88.0009%}
+.album-fit-19{--fit-width:71.68459%}
+.key-19-1{--kx:72.0000%;--ky:21.0000%}
+.album-fit-20{--fit-width:90.87605%}
+.key-20-1{--kx:71.0000%;--ky:75.0000%}
+.album-fit-21{--fit-width:100.00000%}
+.key-21-1{--kx:27.0000%;--ky:21.0006%}
+.album-fit-22{--fit-width:100.00000%}
+.key-22-1{--kx:65.0000%;--ky:18.0000%}
+.key-22-2{--kx:29.0000%;--ky:83.0000%}
+.album-fit-23{--fit-width:100.00000%}
+.key-23-1{--kx:75.0000%;--ky:33.9999%}
+.album-fit-24{--fit-width:99.60056%}
+.key-24-1{--kx:57.0000%;--ky:22.9995%}
+.album-fit-25{--fit-width:81.08108%}
+.key-25-1{--kx:33.0000%;--ky:19.0005%}
+.album-fit-26{--fit-width:100.00000%}
+.key-26-1{--kx:34.0000%;--ky:19.0000%}
+.album-fit-27{--fit-width:100.00000%}
+.key-27-1{--kx:70.0000%;--ky:72.0000%}
+.album-fit-28{--fit-width:74.90637%}
+.key-28-1{--kx:61.0000%;--ky:20.0000%}
+.key-28-2{--kx:67.0000%;--ky:71.0000%}
+.album-fit-29{--fit-width:42.09975%}
 .lineup dd .roster-entry{display:inline-block;max-width:100%;vertical-align:baseline}.lineup dd .roster-entry [data-listed]{display:inline}
+
+/* Photographs keep their native aspect ratio. Row widths follow the negatives. */
+.gallery.proof-row,.photowall.proof-row{display:flex;flex-wrap:wrap;align-items:flex-start;justify-content:flex-start;column-gap:24px;row-gap:clamp(25px,3.5vw,46px);max-width:100%}
+.proof-row>figure{flex:0 0 var(--spread-width);width:var(--spread-width);max-width:none;margin:0}
+.gallery .plate .frame,.chapter-front .plate .frame,.photowall .real-plate .carrier,.seat-views .frame{display:block;position:relative;aspect-ratio:auto;max-height:none;min-height:0;padding:0;background:transparent;overflow:visible}
+.gallery .plate .frame>img,.chapter-front .plate .frame>img,.photowall .real-plate .carrier .print,.photowall .real-plate .print>img,.seat-views img{display:block;width:100%;max-width:100%;height:auto;min-height:0;max-height:none;aspect-ratio:auto;object-fit:contain}
+.gallery .plate figcaption,.photowall .real-plate figcaption{margin:0;padding-top:10px}
+.plate .detail,.real-plate .observ{display:block;max-width:46em;text-wrap:pretty}
+.plate .credit,.real-plate .credit{letter-spacing:.012em}
+.cover .deck{max-width:30em;text-wrap:pretty}
+.route a{padding-block:3px}
+.section-head h2,.minor h3,.press-spread>header h3{word-break:normal}
+.venue-directory{margin:clamp(36px,5vw,72px) 0}
+.venue-directory>header{padding:23px 0 14px;border-top:2px solid var(--ink)}
+.venue-directory h3{font:600 clamp(28px,3vw,43px)/1.35 var(--serif);margin:0;color:var(--ink)}
+.venue-directory>header p{color:var(--body);max-width:48em;line-height:1.8;margin:9px 0 10px}
+.venue-directory h4{margin:30px 0 0;padding:0 0 10px;font:600 19px/1.5 var(--sans);color:var(--green);border-bottom:1px solid var(--green)}
+.outdoor-list,.hall-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(22px,4.2vw,64px);margin:0;padding:0;list-style:none}
+.outdoor-list>li,.hall-list>li{margin:0;min-width:0;border:0;border-bottom:1px solid var(--rule);padding:16px 0 17px}
+.venue-directory h5{font:600 clamp(17px,1.5vw,21px)/1.45 var(--sans);margin:1px 0 5px;color:var(--ink)}
+.venue-directory li p{font:400 15px/1.85 var(--sans);margin:0;max-width:44em;color:var(--body)}
+.hall-list>li{display:grid;grid-template-columns:3.7rem minmax(0,1fr);column-gap:14px}
+.hall-label{font:600 clamp(26px,2.6vw,36px)/1.18 var(--serif);font-variant-numeric:lining-nums tabular-nums;letter-spacing:-.035em;color:var(--green);border-right:1px solid var(--rule);padding-top:1px}
+.hall-label small{display:block;font:500 12px/1.6 var(--sans);letter-spacing:0;margin-top:3px}
+.venue-directory .locations{color:var(--muted);font:500 13px/1.7 var(--sans);margin:0 0 4px;font-variant-numeric:tabular-nums}
+.venue-extra{margin:14px 0 0;padding:15px 20px;border-left:2px solid var(--green);background:#edf0e8}
+.venue-extra p{margin:0;max-width:70em;color:var(--body);line-height:1.8;font-size:15px}
+.venue-extra p+p{margin-top:7px}
+.seat-views{margin:24px 0 32px;padding:clamp(16px,2.5vw,30px);background:#edece4;border-block:1px solid #c5ccc1}
+.seat-views>h4{margin:0 0 15px;font:600 clamp(22px,1.9vw,31px)/1.4 var(--serif);color:var(--ink)}
+.seat-views .gallery{margin:0}
+.seat-views figure figcaption b{display:block}
+.front-group .compact.has-photo{align-items:start}
+@media(min-width:741px) and (max-width:940px){.gallery.proof-row,.photowall.proof-row{column-gap:16px}.proof-row>figure{flex-basis:var(--tablet-width);width:var(--tablet-width)}}
+@media(max-width:740px){.gallery.proof-row,.photowall.proof-row{display:grid;grid-template-columns:minmax(0,1fr);gap:23px}.proof-row>figure{width:100%;max-width:100%}.outdoor-list,.hall-list{grid-template-columns:minmax(0,1fr)}.hall-list>li{grid-template-columns:3rem minmax(0,1fr);gap:12px}.venue-directory>header{padding-top:18px}.venue-directory li p{font-size:15px}.venue-directory h4{margin-top:23px}.seat-views{padding:16px 13px}.cover .deck{max-width:100%}.gallery .plate figcaption,.photowall .real-plate figcaption{padding-top:8px}.venue-extra{padding:12px 14px}}
+@media print{.venue-directory li,.seat-views figure{break-inside:avoid}.venue-directory h4,.venue-directory h3,.seat-views h4{break-after:avoid}}
+
+
+.layout-014e08235656e66e{--spread-width:calc(54.6623794% - 13.1440px);--tablet-width:calc(54.6623794% - 8.7710px);}
+.layout-039803c3a0dab679{--frame:1.78;--natural:1.818182}
+.layout-03b18aeb0a6b02fd{--spread-width:calc(49.9877959% - 12.0221px);--tablet-width:calc(49.9877959% - 8.0230px);}
+.layout-03c7c7cfb37bb132{--spread-width:calc(51.4250652% - 12.3670px);--tablet-width:calc(51.4250652% - 8.2530px);}
+.layout-04f620c95659d776{--spread-width:calc(51.2524085% - 12.3256px);--tablet-width:calc(51.2524085% - 8.2254px);}
+.layout-05f5f2d9e8365922{--spread-width:calc(54.3006867% - 13.0572px);--tablet-width:calc(54.3006867% - 8.7131px);}
+.layout-0717e36c0b317740{left:78%;top:88%}
+.layout-073d7fa824fa4e0a{--spread-width:calc(47.0490899% - 11.3168px);--tablet-width:calc(47.0490899% - 7.5529px);}
+.layout-07f74ee46ba449b8{--spread-width:calc(32.0875851% - 15.4270px);--tablet-width:calc(45.7824596% - 7.3502px);}
+.layout-0852df0372ecbcdd{--spread-width:calc(33.0662876% - 15.8968px);--tablet-width:calc(51.2195122% - 8.2201px);}
+.layout-0abfca9a3d04ed92{--spread-width:calc(45.6993133% - 10.9928px);--tablet-width:calc(45.6993133% - 7.3369px);}
+.layout-0af86f567ea86017{--spread-width:calc(53.0841963% - 12.7652px);--tablet-width:calc(53.0841963% - 8.5185px);}
+.layout-0b39bcffb28971b4{--spread-width:calc(21.3582076% - 10.2769px);--tablet-width:calc(28.7576187% - 4.6262px);}
+.layout-0cc2f782b766e923{--spread-width:calc(50.0000000% - 12.0250px);--tablet-width:calc(50.0000000% - 8.0250px);}
+.layout-0f6e935c41c044da{--spread-width:calc(36.6253929% - 17.6052px);--tablet-width:calc(53.6093532% - 8.6025px);}
+.layout-1358cd35deba2592{left:57%;top:23%}
+.layout-1404d1804020912f{--spread-width:calc(50.0416320% - 12.0350px);--tablet-width:calc(50.0000000% - 8.0250px);}
+.layout-141d86c7637ce3c9{--spread-width:calc(49.9583680% - 12.0150px);--tablet-width:calc(49.8330551% - 7.9983px);}
+.layout-15e3997edded9218{--spread-width:calc(47.4137931% - 11.4043px);--tablet-width:calc(47.4137931% - 7.6112px);}
+.layout-161d25a2f800a16d{--spread-width:calc(49.9707088% - 12.0180px);--tablet-width:calc(49.9707088% - 8.0203px);}
+.layout-164acc02d15839af{--spread-width:calc(44.5908460% - 10.7268px);--tablet-width:calc(44.5908460% - 7.1595px);}
+.layout-16ad831339035483{--spread-width:calc(31.6936423% - 15.2379px);--tablet-width:calc(46.3906468% - 7.4475px);}
+.layout-184956fcf3187966{--spread-width:calc(53.9713470% - 12.9781px);--tablet-width:calc(53.9713470% - 8.6604px);}
+.layout-1a5c4af7e04a8dba{--spread-width:calc(32.6068416% - 15.6763px);--tablet-width:calc(48.2962963% - 7.7524px);}
+.layout-1baeb67d2ae8e0c7{--spread-width:calc(33.0144282% - 15.8719px);--tablet-width:calc(50.0000000% - 8.0250px);}
+.layout-1bf720d8fde6b549{--spread-width:calc(48.2758621% - 11.6112px);--tablet-width:calc(48.2758621% - 7.7491px);}
+.layout-1d3f0a01ec08672d{--spread-width:calc(46.0286530% - 11.0719px);--tablet-width:calc(46.0286530% - 7.3896px);}
+.layout-203bbd9ae661291c{--spread-width:calc(25.7302635% - 12.3755px);--tablet-width:calc(50.0000000% - 8.0250px);}
+.layout-2070d4cdfaebe157{--spread-width:calc(47.0134875% - 11.3082px);--tablet-width:calc(47.0134875% - 7.5472px);}
+.layout-20db93f257f4930d{left:67%;top:71%}
+.layout-20ea1573092ffad5{--spread-width:calc(50.1486931% - 12.0607px);--tablet-width:calc(50.1486931% - 8.0488px);}
+.layout-2478a785ea70af62{--spread-width:calc(43.4495181% - 20.8808px);--tablet-width:calc(60.5781304% - 9.7175px);}
+.layout-25075aed6f9d495d{--spread-width:calc(52.9509101% - 12.7332px);--tablet-width:calc(52.9509101% - 8.4971px);}
+.layout-2710267f8ed21c79{--spread-width:calc(50.0205677% - 12.0299px);--tablet-width:calc(50.0205677% - 8.0283px);}
+.layout-27fb7d2247b6dd96{--spread-width:calc(49.7103215% - 11.9555px);--tablet-width:calc(49.7103215% - 7.9787px);}
+.layout-280660857c18eca9{--spread-width:calc(54.2469665% - 13.0443px);--tablet-width:calc(54.2469665% - 8.7045px);}
+.layout-29863b10c0f7d1f6{--spread-width:calc(41.6555754% - 20.0197px);--tablet-width:calc(50.0000000% - 8.0250px);}
+.layout-29c225b2d88068b4{--spread-width:calc(52.5862069% - 12.6457px);--tablet-width:calc(52.5862069% - 8.4388px);}
+.layout-29d9c90e84221da3{--spread-width:calc(31.6809648% - 15.2319px);--tablet-width:calc(50.0000000% - 8.0250px);}
+.layout-29eadc5ca37a8a5c{left:43%;top:14%}
+.layout-2b1ddec99d5ca893{--spread-width:calc(33.7431571% - 16.2217px);--tablet-width:calc(53.6912752% - 8.6156px);}
+.layout-2b387a7d3bedf585{--spread-width:calc(51.3379584% - 12.3461px);--tablet-width:calc(51.3379584% - 8.2391px);}
+.layout-2c486dc7da22c4d4{--spread-width:calc(51.0856873% - 12.2856px);--tablet-width:calc(51.0856873% - 8.1987px);}
+.layout-2de3311ff9409d89{--spread-width:calc(49.8513069% - 11.9893px);--tablet-width:calc(49.8513069% - 8.0012px);}
+.layout-2ea43ad86668d10e{--spread-width:calc(51.8760196% - 12.4752px);--tablet-width:calc(50.0000000% - 8.0250px);}
+.layout-2fa68130896c60a3{--spread-width:calc(50.0047488% - 12.0261px);--tablet-width:calc(50.0047488% - 8.0258px);}
+.layout-3153d3c4fd04e21d{--spread-width:calc(31.4917025% - 15.1410px);--tablet-width:calc(48.7804878% - 7.8299px);}
+.layout-31c923812fac2477{--spread-width:calc(28.6603009% - 13.7819px);--tablet-width:calc(50.0000000% - 8.0250px);}
+.layout-31d22e32218412fb{--spread-width:calc(50.1253133% - 12.0551px);--tablet-width:calc(50.1253133% - 8.0451px);}
+.layout-326e405536e6775f{left:29%;top:83%}
+.layout-32fd0fd1ff96b480{--spread-width:calc(51.7241379% - 12.4388px);--tablet-width:calc(51.7241379% - 8.3009px);}
+.layout-339e39fe6e571367{left:26%;top:15%}
+.layout-34bf472872c91107{--spread-width:calc(29.9479093% - 14.4000px);--tablet-width:calc(48.3257544% - 7.7571px);}
+.layout-354e67c06a5d736c{--frame:1.85;--natural:1.908397}
+.layout-36a6395db2108d5d{left:42%;top:74%}
+.layout-37f31b433e4ae9b3{--spread-width:calc(50.0122041% - 12.0279px);--tablet-width:calc(50.0122041% - 8.0270px);}
+.layout-38d49eca264e5771{--spread-width:calc(54.0360240% - 12.9936px);--tablet-width:calc(54.0360240% - 8.6708px);}
+.layout-3991d12b8d822d98{--spread-width:calc(48.9143127% - 11.7644px);--tablet-width:calc(48.9143127% - 7.8513px);}
+.layout-3aa75a2008e5ad8f{--spread-width:calc(47.8463264% - 11.5081px);--tablet-width:calc(47.8463264% - 7.6804px);}
+.layout-3d1f4967d90b979f{--frame:1.78;--natural:1.786744}
+.layout-3d4155adecfa735b{--spread-width:calc(51.4931396% - 12.3834px);--tablet-width:calc(51.4931396% - 8.2639px);}
+.layout-3daca60a52b47730{--spread-width:calc(32.4858342% - 15.6182px);--tablet-width:calc(50.0000000% - 8.0250px);}
+.layout-3e0322cd12f10e2a{--spread-width:calc(48.5068604% - 11.6666px);--tablet-width:calc(48.5068604% - 7.7861px);}
+.layout-3efcf8f5dffbecb4{--spread-width:calc(50.2896785% - 12.0945px);--tablet-width:calc(50.2896785% - 8.0713px);}
+.layout-3f76d7ff1ba2046f{--spread-width:calc(49.9258160% - 12.0072px);--tablet-width:calc(49.9258160% - 8.0131px);}
+.layout-40ee4ad59e632c0b{left:62%;top:17%}
+.layout-4253e1d8d90a7a93{--spread-width:calc(49.4734093% - 11.8986px);--tablet-width:calc(49.4734093% - 7.9407px);}
+.layout-4262ac39a9a37e51{--spread-width:calc(45.7505698% - 11.0051px);--tablet-width:calc(45.7505698% - 7.3451px);}
+.layout-42ac25399ace8860{--spread-width:calc(54.4585683% - 13.0951px);--tablet-width:calc(54.4585683% - 8.7384px);}
+.layout-450030c2565a4a25{--spread-width:calc(39.4020826% - 18.9380px);--tablet-width:calc(57.1358987% - 9.1667px);}
+.layout-4509beddd46ce7de{--spread-width:calc(32.0229996% - 15.3960px);--tablet-width:calc(51.6742456% - 8.2929px);}
+.layout-45302e99bc14f768{--spread-width:calc(48.7732342% - 11.7306px);--tablet-width:calc(48.7732342% - 7.8287px);}
+.layout-46068a7b8ed11119{--spread-width:calc(42.0350292% - 10.1134px);--tablet-width:calc(42.0350292% - 6.7506px);}
+.layout-46107fc179455daf{--spread-width:calc(52.0567932% - 12.5186px);--tablet-width:calc(52.0567932% - 8.3541px);}
+.layout-474d22809bacb13b{--spread-width:calc(27.9228158% - 13.4280px);--tablet-width:calc(47.8585846% - 7.6824px);}
+.layout-478f2b6f37fde3de{left:71%;top:76%}
+.layout-47eb6fd594936200{--spread-width:calc(44.8751077% - 10.7950px);--tablet-width:calc(44.8751077% - 7.2050px);}
+.layout-494db3e03a1a4d54{--frame:1.65;--natural:1.634506}
+.layout-49cf8b6277afe5aa{--spread-width:calc(34.1308695% - 16.4078px);--tablet-width:calc(50.2895459% - 8.0713px);}
+.layout-4a1875903b341c70{--spread-width:calc(51.2195122% - 12.3177px);--tablet-width:calc(51.2195122% - 8.2201px);}
+.layout-4b49660297c9b2db{--spread-width:calc(48.2490272% - 11.6048px);--tablet-width:calc(48.2490272% - 7.7448px);}
+.layout-4baddcfe22f11556{left:63%;top:32%}
+.layout-4c70c0f2fb819a74{--spread-width:calc(50.4360465% - 12.1297px);--tablet-width:calc(50.4360465% - 8.0948px);}
+.layout-4cd7fd2952468560{--spread-width:calc(49.8746867% - 11.9949px);--tablet-width:calc(49.8746867% - 8.0049px);}
+.layout-4db1d182375cae72{--spread-width:calc(49.9993777% - 12.0249px);--tablet-width:calc(49.9993777% - 8.0249px);}
+.layout-4f40c65375a7a177{--spread-width:calc(31.2901789% - 15.0443px);--tablet-width:calc(45.7489879% - 7.3448px);}
+.layout-4fb6dca39b2ad916{--spread-width:calc(31.2210384% - 15.0111px);--tablet-width:calc(50.0000000% - 8.0250px);}
+.layout-505f2bf39ad87371{--spread-width:calc(47.9432068% - 11.5314px);--tablet-width:calc(47.9432068% - 7.6959px);}
+.layout-511b19632c9ee2ad{--spread-width:calc(58.9142193% - 14.1644px);--tablet-width:calc(58.9142193% - 9.4513px);}
+.layout-513890b09b9dae60{--spread-width:calc(52.1098980% - 12.5314px);--tablet-width:calc(52.1098980% - 8.3626px);}
+.layout-51c427cd1553b11e{--frame:1.87;--natural:1.612903}
+.layout-528bba21c0f67e2d{--spread-width:calc(48.1239804% - 11.5748px);--tablet-width:calc(50.1176471% - 8.0438px);}
+.layout-53f369bfd000cd96{--spread-width:calc(49.9952512% - 12.0239px);--tablet-width:calc(49.9952512% - 8.0242px);}
+.layout-55def2eaeef887da{--spread-width:calc(33.3561410% - 16.0359px);--tablet-width:calc(50.0000000% - 8.0250px);}
+.layout-58d8a42f71955a16{--frame:1.87;--natural:1.541726}
+.layout-58f8a3afbd388491{--spread-width:calc(45.5414317% - 10.9549px);--tablet-width:calc(45.5414317% - 7.3116px);}
+.layout-5b30bc8d30af4325{--spread-width:calc(42.6793981% - 20.5111px);--tablet-width:calc(50.0000000% - 8.0250px);}
+.layout-5ee5d64a73e5cacc{--spread-width:calc(34.9073243% - 16.7805px);--tablet-width:calc(51.7037037% - 8.2976px);}
+.layout-602352e9669cd8b6{--spread-width:calc(54.8051521% - 13.1782px);--tablet-width:calc(54.8051521% - 8.7938px);}
+.layout-616e6320ea05ffd5{--spread-width:calc(48.9223441% - 11.7664px);--tablet-width:calc(48.9223441% - 7.8526px);}
+.layout-62874b09d5e5939b{--spread-width:calc(28.1150398% - 13.5202px);--tablet-width:calc(41.1877770% - 6.6150px);}
+.layout-632e1651eca52616{--spread-width:calc(46.6666667% - 11.2250px);--tablet-width:calc(46.6666667% - 7.4917px);}
+.layout-63b4514f242b92c7{--frame:1.65;--natural:1.931429}
+.layout-64530a283f0d51d7{--spread-width:calc(55.4091540% - 13.3232px);--tablet-width:calc(55.4091540% - 8.8905px);}
+.layout-65f1695d60fc0425{--spread-width:calc(45.1948479% - 10.8718px);--tablet-width:calc(45.1948479% - 7.2562px);}
+.layout-6667e379d331f61e{--spread-width:calc(47.1826827% - 11.3488px);--tablet-width:calc(47.1826827% - 7.5742px);}
+.layout-669ae4543fa9d963{--frame:1.78;--natural:1.333333}
+.layout-66ef074d2c240c20{--spread-width:calc(37.1804212% - 17.8716px);--tablet-width:calc(54.2126597% - 8.6990px);}
+.layout-69efb47ff595b50e{--spread-width:calc(36.9360316% - 17.7543px);--tablet-width:calc(55.1402796% - 8.8474px);}
+.layout-6a4005d7ef87ecc7{--spread-width:calc(27.6912252% - 13.3168px);--tablet-width:calc(43.4285714% - 6.9736px);}
+.layout-6a5c5c70e712885b{--spread-width:calc(52.9115288% - 25.4225px);--tablet-width:calc(71.2423813% - 11.4238px);}
+.layout-6a63ffa09ced0e18{--spread-width:calc(37.1051680% - 17.8355px);--tablet-width:calc(54.2510121% - 8.7052px);}
+.layout-6c18dd4c68cdab28{--frame:1.65;--natural:2.017167}
+.layout-6cd8b42738806cf0{left:36.6%;top:16.14%}
+.layout-6d2767856f4ec54a{--frame:1.68;--natural:1.526718}
+.layout-6ddb9c3789f66fcc{--frame:1.67;--natural:2.017167}
+.layout-6dfd9a7f8a58f96b{left:22%;top:17%}
+.layout-6ebfe9cf25e6027f{--spread-width:calc(48.9795918% - 11.7801px);--tablet-width:calc(48.9795918% - 7.8617px);}
+.layout-6f265b81dff4e350{--spread-width:calc(34.6286327% - 16.6467px);--tablet-width:calc(50.0000000% - 8.0250px);}
+.layout-6f38f51f55b110f8{--spread-width:calc(50.0741840% - 12.0428px);--tablet-width:calc(50.0741840% - 8.0369px);}
+.layout-6f9d14406c06e1b9{--spread-width:calc(35.2003447% - 16.9212px);--tablet-width:calc(54.2668575% - 8.7077px);}
+.layout-7003294d37a24bd1{--spread-width:calc(43.1074081% - 20.7166px);--tablet-width:calc(59.9237691% - 9.6128px);}
+.layout-707bdeb68c3f2561{--spread-width:calc(50.0000000% - 12.0250px);--tablet-width:calc(50.0100020% - 8.0266px);}
+.layout-72810f4560eea3ac{--spread-width:calc(48.7475915% - 11.7244px);--tablet-width:calc(48.7475915% - 7.8246px);}
+.layout-7293d750258e3c62{--spread-width:calc(52.8173173% - 12.7012px);--tablet-width:calc(52.8173173% - 8.4758px);}
+.layout-7434d0644afa4b18{--spread-width:calc(50.3010247% - 12.0972px);--tablet-width:calc(50.3010247% - 8.0732px);}
+.layout-75306dd81cd88548{--frame:1.85;--natural:1.500000}
+.layout-7554313196f77183{--spread-width:calc(34.9027658% - 16.7783px);--tablet-width:calc(51.7157459% - 8.2995px);}
+.layout-75e3bc8cf08ddd3a{--spread-width:calc(64.3992166% - 15.4808px);--tablet-width:calc(64.3992166% - 10.3289px);}
+.layout-7607647d6f0714c3{--spread-width:calc(50.9433962% - 12.2514px);--tablet-width:calc(50.9433962% - 8.1759px);}
+.layout-7676b59db0d2371f{left:65%;top:21%}
+.layout-7787c201c99519e6{--spread-width:calc(29.9129288% - 14.3832px);--tablet-width:calc(50.0000000% - 8.0250px);}
+.layout-7821bd2babe0efbd{left:75%;top:34%}
+.layout-7878e151d6d4d6ee{--spread-width:calc(43.7045280% - 10.5141px);--tablet-width:calc(43.7045280% - 7.0177px);}
+.layout-79275221f0b74826{--spread-width:calc(27.1902123% - 13.0763px);--tablet-width:calc(50.0000000% - 8.0250px);}
+.layout-7941ff026c2f5404{--spread-width:calc(30.0495402% - 14.4488px);--tablet-width:calc(44.8597204% - 7.2026px);}
+.layout-7989c0ea2ec4d7f3{--spread-width:calc(35.6007834% - 8.5692px);--tablet-width:calc(35.6007834% - 5.7211px);}
+.layout-7a010c1ad95592aa{--spread-width:calc(31.6046531% - 15.1952px);--tablet-width:calc(50.1669449% - 8.0517px);}
+.layout-7a8608c7790e30af{--frame:1.86;--natural:2.017167}
+.layout-7d30285d9af09d5f{--spread-width:calc(34.8837209% - 16.7692px);--tablet-width:calc(51.7241379% - 8.3009px);}
+.layout-7e10336b2d2ec14b{--frame:1.72;--natural:1.498829}
+.layout-7e5347150ab08473{--spread-width:calc(52.9022777% - 12.7215px);--tablet-width:calc(52.9022777% - 8.4894px);}
+.layout-8073663809fcf31d{--spread-width:calc(27.8230069% - 13.3800px);--tablet-width:calc(50.0000000% - 8.0250px);}
+.layout-80bc4eec506b561f{left:71%;top:75%}
+.layout-82723556df8f728c{--spread-width:calc(32.5581395% - 15.6529px);--tablet-width:calc(48.2758621% - 7.7491px);}
+.layout-83a79eb471857050{--spread-width:calc(37.6410971% - 18.0927px);--tablet-width:calc(52.1511018% - 8.3692px);}
+.layout-83b22dfbd6dce3c5{--spread-width:calc(50.2172253% - 12.0771px);--tablet-width:calc(50.2172253% - 8.0598px);}
+.layout-83c3f3b85926a0e2{--frame:1.64;--natural:1.502347}
+.layout-84fc5a6d8b52e690{--spread-width:calc(46.9158037% - 11.2848px);--tablet-width:calc(46.9158037% - 7.5315px);}
+.layout-85e67ad9b770cf95{--spread-width:calc(36.2373103% - 17.4189px);--tablet-width:calc(50.0000000% - 8.0250px);}
+.layout-895cd971242157f8{--spread-width:calc(38.0290911% - 18.2790px);--tablet-width:calc(54.2372881% - 8.7030px);}
+.layout-8973986db931f70d{--spread-width:calc(49.5639535% - 11.9203px);--tablet-width:calc(49.5639535% - 7.9552px);}
+.layout-89a8a5ef2de6e7a8{--spread-width:calc(52.9865125% - 12.7418px);--tablet-width:calc(52.9865125% - 8.5028px);}
+.layout-8bbbb80ed2d76794{--spread-width:calc(30.7689830% - 14.7941px);--tablet-width:calc(47.0679813% - 7.5559px);}
+.layout-8c0d49e9da049df6{left:34%;top:19%}
+.layout-8c389f668427a229{--spread-width:calc(32.4635015% - 15.6075px);--tablet-width:calc(48.4780995% - 7.7815px);}
+.layout-8de385ea81892d2e{left:33%;top:19%}
+.layout-8e2784d7a6cdba18{--frame:1.85;--natural:1.842610}
+.layout-8e549d8722a091a0{--spread-width:calc(29.5599597% - 14.2138px);--tablet-width:calc(42.8641013% - 6.8833px);}
+.layout-8e7138f9c9450a81{--spread-width:calc(39.7950470% - 9.5758px);--tablet-width:calc(39.7950470% - 6.3922px);}
+.layout-8e86824faa01ab85{left:27%;top:21%}
+.layout-8efc8a3c3693a121{left:70%;top:89%}
+.layout-8f5354055081a449{--spread-width:calc(49.9374218% - 12.0100px);--tablet-width:calc(49.9374218% - 8.0150px);}
+.layout-8f8eac339879f331{--spread-width:calc(40.1455991% - 19.2949px);--tablet-width:calc(58.8122230% - 9.4350px);}
+.layout-9222035745e209e2{--spread-width:calc(33.3333333% - 16.0250px);--tablet-width:calc(50.0000000% - 8.0250px);}
+.layout-9344c4417a834276{--spread-width:calc(64.7154724% - 15.5567px);--tablet-width:calc(64.7154724% - 10.3795px);}
+.layout-93eb56c8a6de5ce3{--spread-width:calc(34.5358960% - 16.6022px);--tablet-width:calc(47.8488982% - 7.6808px);}
+.layout-96e079e6051b2a0b{--spread-width:calc(60.2049530% - 14.4742px);--tablet-width:calc(60.2049530% - 9.6578px);}
+.layout-9748fbbfd94e842b{--spread-width:calc(54.2494302% - 13.0449px);--tablet-width:calc(54.2494302% - 8.7049px);}
+.layout-979e93a098cff831{--spread-width:calc(37.9994861% - 18.2648px);--tablet-width:calc(54.2175404% - 8.6998px);}
+.layout-97a218d0dd92dd48{--frame:1.65;--natural:1.502146}
+.layout-97dca20fb5947208{left:31%;top:61%}
+.layout-9825e9f7ea5a9c9a{--spread-width:calc(31.4021229% - 15.0980px);--tablet-width:calc(45.7873403% - 7.3510px);}
+.layout-9a8d09fd810bc9a1{--frame:1.86;--natural:1.333333}
+.layout-9a9c06007a1bb319{--spread-width:calc(33.0189643% - 15.8741px);--tablet-width:calc(49.3049253% - 7.9138px);}
+.layout-9b807dba21c11133{--spread-width:calc(52.9567520% - 12.7346px);--tablet-width:calc(52.9567520% - 8.4981px);}
+.layout-9b8b4debcf487e41{--spread-width:calc(32.1312832% - 15.4480px);--tablet-width:calc(50.0000000% - 8.0250px);}
+.layout-9ba2ffd43a0e126d{--spread-width:calc(50.0006223% - 12.0251px);--tablet-width:calc(50.0006223% - 8.0251px);}
+.layout-9bb393cfc0fda49f{--spread-width:calc(51.0204082% - 12.2699px);--tablet-width:calc(51.0204082% - 8.1883px);}
+.layout-9dd620deb8a64d8b{--spread-width:calc(36.3536370% - 17.4747px);--tablet-width:calc(49.9296018% - 8.0137px);}
+.layout-9f4a95c532f0e819{--spread-width:calc(49.9794323% - 12.0201px);--tablet-width:calc(49.9794323% - 8.0217px);}
+.layout-9fe9fb134be1234e{--spread-width:calc(33.0347068% - 15.8817px);--tablet-width:calc(50.0000000% - 8.0250px);}
+.layout-9ff51ae7821821a2{--spread-width:calc(34.5017918% - 16.5859px);--tablet-width:calc(51.5219005% - 8.2685px);}
+.layout-a046eae87aab366c{--frame:1.67;--natural:1.067273}
+.layout-a0bf0e5b578168bb{--spread-width:calc(32.5868646% - 15.6667px);--tablet-width:calc(48.2842541% - 7.7505px);}
+.layout-a0efff03374aeae6{--spread-width:calc(47.8901020% - 11.5186px);--tablet-width:calc(47.8901020% - 7.6874px);}
+.layout-a2537766b3d4ba4d{--spread-width:calc(28.2752410% - 13.5971px);--tablet-width:calc(50.0000000% - 8.0250px);}
+.layout-a6568d9164fd376f{--spread-width:calc(32.5103696% - 15.6300px);--tablet-width:calc(49.8823529% - 8.0062px);}
+.layout-a970896938167b47{--spread-width:calc(34.9561699% - 16.8040px);--tablet-width:calc(50.8239280% - 8.1568px);}
+.layout-a97c0e7c196508e3{--spread-width:calc(51.0776559% - 12.2836px);--tablet-width:calc(51.0776559% - 8.1974px);}
+.layout-a9b6b4b77059276a{left:72%;top:21%}
+.layout-ab3177e84b6777e3{--spread-width:calc(50.0625782% - 12.0400px);--tablet-width:calc(50.0625782% - 8.0350px);}
+.layout-acc00781ab8a7542{--frame:1.87;--natural:1.931429}
+.layout-ad0cb340c6175952{--frame:1.72;--natural:1.500586}
+.layout-add606e8a4a208f3{--spread-width:calc(33.9499321% - 16.3210px);--tablet-width:calc(50.6950747% - 8.1362px);}
+.layout-ae62db032bbef87c{--spread-width:calc(55.6102170% - 13.3715px);--tablet-width:calc(55.6102170% - 8.9226px);}
+.layout-afa89d3280cf31b4{--spread-width:calc(31.4174559% - 15.1054px);--tablet-width:calc(50.0000000% - 8.0250px);}
+.layout-b0f909f90783e66d{--frame:1.87;--natural:1.503759}
+.layout-b0fc8a1c8e5e7ece{--spread-width:calc(29.6649272% - 14.2642px);--tablet-width:calc(45.7331425% - 7.3423px);}
+.layout-b12c20934d4c99f3{--spread-width:calc(46.4164299% - 11.1649px);--tablet-width:calc(46.4164299% - 7.4516px);}
+.layout-b2ec2e5eb09495cb{--spread-width:calc(52.9411765% - 12.7309px);--tablet-width:calc(52.9411765% - 8.4956px);}
+.layout-b6b75e0e85d2e194{--spread-width:calc(51.2267658% - 12.3194px);--tablet-width:calc(51.2267658% - 8.2213px);}
+.layout-b6bee24744e467d9{--spread-width:calc(27.2433079% - 13.1018px);--tablet-width:calc(50.0000000% - 8.0250px);}
+.layout-b6f50c7386573693{--spread-width:calc(33.8227916% - 16.2599px);--tablet-width:calc(49.1760720% - 7.8932px);}
+.layout-b7a7070c61f5dfbf{--spread-width:calc(44.3897830% - 10.6785px);--tablet-width:calc(44.3897830% - 7.1274px);}
+.layout-b909177ec4a7006f{--spread-width:calc(45.7530335% - 11.0057px);--tablet-width:calc(45.7530335% - 7.3455px);}
+.layout-bba51080fafb5f23{--spread-width:calc(49.0566038% - 11.7986px);--tablet-width:calc(49.0566038% - 7.8741px);}
+.layout-bc570571e150703c{--spread-width:calc(47.0432480% - 11.3154px);--tablet-width:calc(47.0432480% - 7.5519px);}
+.layout-bd442cc0855e504e{--spread-width:calc(52.1536736% - 12.5419px);--tablet-width:calc(52.1536736% - 8.3696px);}
+.layout-bf820dd3e7e5db37{--spread-width:calc(35.2845276% - 8.4933px);--tablet-width:calc(35.2845276% - 5.6705px);}
+.layout-bf94dc895447fbeb{--frame:1.68;--natural:1.727447}
+.layout-c02db326aaa0ba90{--spread-width:calc(50.5265907% - 12.1514px);--tablet-width:calc(50.5265907% - 8.1093px);}
+.layout-c1800007fa640a11{--spread-width:calc(50.0292912% - 12.0320px);--tablet-width:calc(50.0292912% - 8.0297px);}
+.layout-c1a5399bd55d4a64{--spread-width:calc(32.5581395% - 15.6529px);--tablet-width:calc(50.0000000% - 8.0250px);}
+.layout-c214047f764b5637{--spread-width:calc(42.4303188% - 10.2083px);--tablet-width:calc(42.4303188% - 6.8139px);}
+.layout-c3c126cecd57a176{--frame:1.64;--natural:1.779359}
+.layout-c59bf67f7892ff34{--spread-width:calc(46.0219135% - 11.0703px);--tablet-width:calc(46.0219135% - 7.3885px);}
+.layout-c5c6537a32962a33{--spread-width:calc(57.9649708% - 13.9366px);--tablet-width:calc(57.9649708% - 9.2994px);}
+.layout-c7d080ce33976a4b{--spread-width:calc(28.2752410% - 13.5971px);--tablet-width:calc(39.4218696% - 6.3325px);}
+.layout-c87a91465c3e5175{--spread-width:calc(33.3219295% - 16.0195px);--tablet-width:calc(50.0000000% - 8.0250px);}
+.layout-c9e88a38141c5393{--spread-width:calc(49.7827747% - 11.9729px);--tablet-width:calc(49.7827747% - 7.9902px);}
+.layout-cb976637ac05c113{--spread-width:calc(41.1844610% - 9.9093px);--tablet-width:calc(41.1844610% - 6.6145px);}
+.layout-ce67c718be99228a{--spread-width:calc(51.7509728% - 12.4452px);--tablet-width:calc(51.7509728% - 8.3052px);}
+.layout-d31b5298895925cf{--spread-width:calc(56.2954720% - 13.5359px);--tablet-width:calc(56.2954720% - 9.0323px);}
+.layout-d3638707a370395c{--spread-width:calc(47.0588235% - 11.3191px);--tablet-width:calc(47.0588235% - 7.5544px);}
+.layout-d9ae042b08ce1951{--spread-width:calc(45.3376206% - 10.9060px);--tablet-width:calc(45.3376206% - 7.2790px);}
+.layout-da6d4c55ce115424{--spread-width:calc(63.0914826% - 15.1670px);--tablet-width:calc(63.0914826% - 10.1196px);}
+.layout-da783a01b322ec5b{--frame:1.67;--natural:1.412483}
+.layout-dbef36ec94eb5937{--spread-width:calc(53.5835701% - 12.8851px);--tablet-width:calc(53.5835701% - 8.5984px);}
+.layout-dd8749112fbb6775{--frame:1.67;--natural:1.930618}
+.layout-dd95b3b24d6b0907{left:61%;top:20%}
+.layout-ddd804b8a0775a36{--spread-width:calc(53.3333333% - 12.8250px);--tablet-width:calc(53.3333333% - 8.5583px);}
+.layout-df86fd552025a500{--spread-width:calc(48.6620416% - 11.7039px);--tablet-width:calc(48.6620416% - 7.8109px);}
+.layout-e0737984bdd1e666{--spread-width:calc(48.7804878% - 11.7323px);--tablet-width:calc(48.7804878% - 7.8299px);}
+.layout-e20f062962497e24{left:22%;top:77%}
+.layout-e22bc557403958cd{--spread-width:calc(29.1034730% - 13.9947px);--tablet-width:calc(46.3087248% - 7.4344px);}
+.layout-e2bb51aa63fc4503{--spread-width:calc(37.1533698% - 17.8586px);--tablet-width:calc(50.0000000% - 8.0250px);}
+.layout-e302a8ae5185a5ef{--spread-width:calc(31.0379577% - 14.9232px);--tablet-width:calc(50.0000000% - 8.0250px);}
+.layout-e402b1db4212d167{--spread-width:calc(34.6023844% - 16.6341px);--tablet-width:calc(52.9320187% - 8.4941px);}
+.layout-e4a294afe53534ac{--spread-width:calc(49.6989753% - 11.9528px);--tablet-width:calc(49.6989753% - 7.9768px);}
+.layout-e5ceaa25f26cd76f{--spread-width:calc(36.2996051% - 17.4488px);--tablet-width:calc(49.8917749% - 8.0077px);}
+.layout-e83a71a4cc687319{--spread-width:calc(28.8296692% - 13.8632px);--tablet-width:calc(40.0762309% - 6.4372px);}
+.layout-e9f865848b3b1851{--spread-width:calc(55.1248923% - 13.2550px);--tablet-width:calc(55.1248923% - 8.8450px);}
+.layout-eb83bcf2568fa1a3{--spread-width:calc(36.0714645% - 17.3393px);--tablet-width:calc(56.5714286% - 9.0764px);}
+.layout-eb8728c161c7ad09{--frame:1.64;--natural:1.782683}
+.layout-ec98d4c914f520ba{--spread-width:calc(33.0311036% - 15.8799px);--tablet-width:calc(45.7627119% - 7.3470px);}
+.layout-ed5b13b126247986{--spread-width:calc(33.7378473% - 16.2192px);--tablet-width:calc(49.7104541% - 7.9787px);}
+.layout-ef1b7b7c51a8f8ab{--spread-width:calc(35.4420099% - 17.0372px);--tablet-width:calc(50.0000000% - 8.0250px);}
+.layout-f01716a78d8d98ad{--spread-width:calc(58.8155390% - 14.1407px);--tablet-width:calc(58.8155390% - 9.4355px);}
+.layout-f296e969ec83d7f1{--spread-width:calc(48.5749348% - 11.6830px);--tablet-width:calc(48.5749348% - 7.7970px);}
+.layout-f34449cabb09e828{--spread-width:calc(57.5696812% - 13.8417px);--tablet-width:calc(57.5696812% - 9.2361px);}
+.layout-f3765c44cdce7f25{--frame:1.78;--natural:0.749376}
+.layout-f4d82d8ccb1b26cb{--spread-width:calc(31.7393611% - 15.2599px);--tablet-width:calc(50.0000000% - 8.0250px);}
+.layout-f535db78d873349c{left:64%;top:28%}
+.layout-f5f8bcdb09a2314e{--spread-width:calc(28.0629227% - 13.4952px);--tablet-width:calc(49.9899980% - 8.0234px);}
+.layout-f7082cf11e67180b{--spread-width:calc(41.0857807% - 9.8856px);--tablet-width:calc(41.0857807% - 6.5987px);}
+.layout-f8a64d477be6d134{--spread-width:calc(30.4216088% - 14.6274px);--tablet-width:calc(52.1414154% - 8.3676px);}
+.layout-f9a883a3397b5b75{--spread-width:calc(45.9639760% - 11.0564px);--tablet-width:calc(45.9639760% - 7.3792px);}
+.layout-fa6cebf3480d7c48{--spread-width:calc(36.4570871% - 17.5244px);--tablet-width:calc(50.1082251% - 8.0423px);}
+.layout-fa7c5a219397d171{--spread-width:calc(36.4561506% - 17.5240px);--tablet-width:calc(50.0703982% - 8.0363px);}
+.layout-fb66a7537b8a92ad{--spread-width:calc(36.9085174% - 8.8830px);--tablet-width:calc(36.9085174% - 5.9304px);}
+.layout-fbb4f34e51f3d8b2{left:70%;top:72%}
+.layout-fcc44689a126feaf{--spread-width:calc(46.9339623% - 11.2892px);--tablet-width:calc(46.9339623% - 7.5344px);}
+.layout-fcd05a0175c37f14{left:55%;top:22%}
+.layout-fd031e5a67938f73{left:65%;top:18%}
+.layout-fd14776060c4dc22{--spread-width:calc(53.9780865% - 12.9797px);--tablet-width:calc(53.9780865% - 8.6615px);}
+.layout-fe1b6c36a01e09cc{--spread-width:calc(47.0977223% - 11.3285px);--tablet-width:calc(47.0977223% - 7.5606px);}
+.layout-fe2668a481a62953{--spread-width:calc(35.1347281% - 16.8897px);--tablet-width:calc(50.0000000% - 8.0250px);}
+.layout-ff94d7d4da6701a2{--spread-width:calc(53.0660377% - 12.7608px);--tablet-width:calc(53.0660377% - 8.5156px);}
